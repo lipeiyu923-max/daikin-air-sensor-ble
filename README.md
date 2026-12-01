@@ -1,6 +1,6 @@
-# 大金空气检测器 BLE 改造（Daikin Air Sensor BLE）
+# 大金空气传感器 BLE 改造（Daikin Air Sensor BLE）
 
-把大金 **BRY88AB151K** 空气检测器从「Wi-Fi + 云端」方案改造为**纯蓝牙本地方案**：
+把大金 **BRY88AB151K** 空气检测器（大金空气传感器）从「Wi-Fi + 云端」方案改造为**纯蓝牙本地方案**：
 自研 ESP32 固件（ESP-IDF + NimBLE）+ macOS 菜单栏 App，数据不出家门，支持**无线 OTA** 升级固件。
 
 ![设备外观](docs/images/BRY88AB151K.jpg)
