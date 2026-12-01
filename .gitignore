@@ -1,0 +1,22 @@
+# Build outputs
+build/
+firmware/build/
+mac-app/build/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local tooling / virtualenvs
+venv/
+tools/
+
+# Device-specific artifacts — never commit factory backups or flash archives
+factory-backup.bin
+otadata.bin
+selector.bin
+daikin-ota-trial-*/
+daikin-bounded-flash-*/
+daikin-factory-restore-*/
+daikin-guarded-release-*/
+daikin-uart-*.txt
+*.log
